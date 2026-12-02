@@ -1,0 +1,14 @@
+# Block personal AI agents
+
+# Hark (published token)
+User-agent: HarkBot
+Disallow: /
+
+# Muse, Pickle, Dots: no published user-agent token (name-based, unverified)
+User-agent: Muse
+User-agent: Pickle
+User-agent: Dots
+Disallow: /
+
+User-agent: *
+Allow: /
